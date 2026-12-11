@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./assets/goldfish.svg" width="960" alt="也酒的个人主页。橘金色的金鱼在深青色水中摆尾游动，水泡缓缓上浮。">
+  <img src="./assets/goldfish-swim.svg" width="960" alt="一尾橘白金鱼舒展半透明的长尾，缓缓游过主页。">
 </p>
