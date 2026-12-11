@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="title desc">
+  <title id="title">也酒 · 金鱼缸</title>
+  <desc id="desc">一尾橘金鱼游过幽青水草，水面光束与气泡轻轻摇曳。</desc>
+  <defs>
+    <linearGradient id="water" x2=".15" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#245456"/>
+      <stop offset=".55" stop-color="#103036"/>
+      <stop offset="1" stop-color="#081d25"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".67" cy=".13" r=".65">
+      <stop stop-color="#a6e0be" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#a6e0be" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fin" x1="0" y1=".35" x2="1" y2=".82">
+      <stop stop-color="#c9412e" stop-opacity=".36"/>
+      <stop offset=".45" stop-color="#f17842" stop-opacity=".84"/>
+      <stop offset="1" stop-color="#ffd079"/>
+    </linearGradient>
+    <linearGradient id="body" x1=".34" y1="0" x2=".58" y2="1">
+      <stop stop-color="#fff0b4"/>
+      <stop offset=".29" stop-color="#ffc16b"/>
+      <stop offset=".63" stop-color="#ed783f"/>
+      <stop offset="1" stop-color="#ac3928"/>
+    </linearGradient>
+    <radialGradient id="cheek">
+      <stop stop-color="#fff1c8" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#fff1c8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="tank">
+      <rect width="960" height="360" rx="22"/>
+    </clipPath>
+    <clipPath id="fish-body">
+      <path d="M-32 0C-10-22 20-37 48-34C72-32 93-14 94 2C95 22 72 35 49 36C19 37-12 23-32 7Z"/>
+    </clipPath>
+    <pattern id="scales" width="14" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0-6Q13 0 0 6M7 0Q20 6 7 12M0 6Q13 12 0 18" fill="none" stroke="#ffe4ad" stroke-opacity=".48" stroke-width=".9"/>
+    </pattern>
+    <path id="leaf" d="M0 0C-1-43-48-81-32-134C-18-108 25-77 0 0Z"/>
+    <path id="frond" d="M0 0C7-35 39-60 47-103C23-94-6-53 0 0Z"/>
+    <g id="bubble">
+      <circle r="5" fill="#b6e5d1" fill-opacity=".09" stroke="#bbebd2" stroke-opacity=".55"/>
+      <path d="M-3 0Q-3-3 0-3" fill="none" stroke="#def9e3" stroke-linecap="round" stroke-opacity=".8"/>
+    </g>
+  </defs>
+  <g clip-path="url(#tank)">
+    <path fill="url(#water)" d="M0 0H960V360H0Z"/>
+    <path fill="url(#light)" d="M0 0H960V360H0Z"/>
+    <g fill="#b1e4c2" opacity=".09">
+      <path d="M565 0H613L504 292 470 312Z"/>
+      <path d="M640 0H697L767 291 733 269Z"/>
+      <path d="M719 0H755L921 243 886 230Z"/>
+      <animate attributeName="opacity" values=".07;.14;.07" dur="10s" repeatCount="indefinite"/>
+    </g>
+    <path d="M0 40C170 62 225 5 376 27S612 63 750 29 881 28 960 12M0 53C131 68 246 26 354 40S567 78 723 46 886 30 960 24" fill="none" stroke="#a2d7bf" stroke-width="2" opacity=".22"/>
+    <path d="M0 312C185 253 313 331 474 315S765 250 960 302V360H0Z" fill="#19414a"/>
+    <path d="M0 319C196 349 274 303 446 330S715 274 960 313V360H0Z" fill="#0d2831"/>
+    <g fill="#2c655f" opacity=".8">
+      <use href="#leaf" transform="translate(74 356) rotate(-14) scale(1.14)"/>
+      <use href="#frond" transform="translate(70 357) rotate(-10) scale(.95)"/>
+      <use href="#leaf" transform="translate(876 354) rotate(-22) scale(.9)"/>
+      <use href="#frond" transform="translate(894 354) rotate(13) scale(1.25)"/>
+      <use href="#leaf" transform="translate(943 360) rotate(26) scale(1.3)"/>
+      <use href="#leaf" transform="translate(826 357) rotate(-31) scale(.65)"/>
+    </g>
+    <g fill="#122f36">
+      <use href="#leaf" transform="translate(28 363) rotate(21) scale(1.22)"/>
+      <use href="#frond" transform="translate(34 372) rotate(21) scale(1.1)"/>
+      <use href="#leaf" transform="translate(923 361) rotate(-20) scale(.95)"/>
+      <use href="#frond" transform="translate(910 365) rotate(4) scale(1.5)"/>
+      <path d="M0 347C70 316 123 353 201 343C340 326 409 353 525 348C694 341 793 322 960 342V360H0Z"/>
+    </g>
+    <g fill="#75a79a" opacity=".48">
+      <ellipse cx="173" cy="335" rx="9" ry="2"/>
+      <ellipse cx="196" cy="342" rx="4" ry="1.7"/>
+      <ellipse cx="786" cy="330" rx="11" ry="2.5"/>
+      <ellipse cx="810" cy="338" rx="5" ry="1.8"/>
+    </g>
+    <g opacity=".75">
+      <use href="#bubble" x="846" y="281">
+        <animateTransform attributeName="transform" type="translate" values="0 0;8 -67;2 -142;17 -242" dur="9s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.8;.8;0" keyTimes="0;.18;.78;1" dur="9s" repeatCount="indefinite"/>
+      </use>
+      <use href="#bubble" x="798" y="246">
+        <animateTransform attributeName="transform" type="translate" values="0 22;-11 -57;2 -148;4 -220" begin="-4s" dur="11s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.7;.7;0" keyTimes="0;.18;.78;1" begin="-4s" dur="11s" repeatCount="indefinite"/>
+      </use>
+      <use href="#bubble" transform="translate(746 101) scale(.58)"/>
+      <use href="#bubble" transform="translate(834 135) scale(.73)"/>
+      <use href="#bubble" transform="translate(774 79) scale(.38)"/>
+    </g>
+    <g fill="#ffe7af" font-family="Georgia, 'Noto Serif CJK SC', 'Microsoft YaHei', serif">
+      <text x="115" y="135" font-size="13" letter-spacing="4" opacity=".82">GOLDFISH POND</text>
+      <text x="111" y="202" font-size="61" letter-spacing="8" paint-order="stroke" stroke="#183c3f" stroke-width="2">也酒</text>
+      <text x="115" y="239" fill="#b9d3bf" font-size="15" letter-spacing="4">GitHub</text>
+    </g>
+    <g transform="translate(580 183)">
+      <animateTransform attributeName="transform" type="translate" values="580 183;650 167;703 151;661 202;565 211;580 183" keyTimes="0;.18;.35;.55;.85;1" dur="14s" repeatCount="indefinite" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
+      <g>
+        <animateTransform attributeName="transform" type="scale" values="1 1;1 1;-1 1;-1 1;1 1;1 1" keyTimes="0;.35;.43;.82;.9;1" dur="14s" repeatCount="indefinite"/>
+        <g transform="translate(-25 3)">
+          <path d="M5 0C-24-15-44-16-78-52C-79-29-106-21-111-10C-82-5-58 0-46 4C-75 9-88 26-100 43C-69 37-56 58-37 49C-36 32-22 14 5 4Z" fill="url(#fin)" stroke="#f3a568" stroke-opacity=".58"/>
+          <g fill="none" stroke="#ffd595" stroke-opacity=".52" stroke-width="1.3">
+            <path d="M-2 2Q-42-7-78-43M-3 2Q-53-13-100-12M-4 4Q-49 11-89 38M-3 4Q-36 21-41 44"/>
+          </g>
+          <animateTransform attributeName="transform" type="rotate" values="-9 -25 3;10 -25 3;-9 -25 3" additive="sum" dur="1.25s" repeatCount="indefinite" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1"/>
+        </g>
+        <path d="M-9-13C4-23 8-53 32-60C33-44 54-40 66-27Z" fill="url(#fin)" stroke="#ffcc87" stroke-opacity=".5"/>
+        <path d="M-3 20C2 37 0 53-15 62C12 61 26 42 38 27Z" fill="url(#fin)"/>
+        <path d="M-32 0C-10-22 20-37 48-34C72-32 93-14 94 2C95 22 72 35 49 36C19 37-12 23-32 7Z" fill="url(#body)" stroke="#ffc67c" stroke-opacity=".82"/>
+        <path d="M-36-29H49Q33 3 51 36H-36Z" fill="url(#scales)" clip-path="url(#fish-body)"/>
+        <ellipse cx="62" cy="-6" rx="25" ry="23" fill="url(#cheek)" opacity=".82"/>
+        <path d="M48-21Q32 0 49 23" fill="none" stroke="#aa472f" stroke-opacity=".7" stroke-width="1.6"/>
+        <path d="M46 13C36 28 24 47 1 51C9 34 22 18 46 13Z" fill="url(#fin)" stroke="#ffc080" stroke-opacity=".52">
+          <animateTransform attributeName="transform" type="rotate" values="-7 43 16;9 43 16;-7 43 16" dur="1.4s" repeatCount="indefinite"/>
+        </path>
+        <circle cx="72" cy="-6" r="8" fill="#ffd391"/>
+        <circle cx="73" cy="-6" r="5.7" fill="#332324"/>
+        <circle cx="75" cy="-8" r="1.9" fill="#fff8da"/>
+        <path d="M86 8Q91 6 94 8" fill="none" stroke="#a44736" stroke-linecap="round" stroke-width="1.4"/>
+      </g>
+    </g>
+  </g>
+</svg>
